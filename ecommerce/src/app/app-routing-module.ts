@@ -17,7 +17,11 @@ const routes: Routes = [
   {
     path: 'lista-exercicios-2',
     loadChildren: () => import('./lista-exercicios-2/lista-exercicios-2-module').then(m => m.ListaExercicios2Module),
-  }
+  },
+  {
+    path: 'material',
+    loadChildren: () => import('./material/material-module').then(m => m.MaterialModule),
+  },
 ];
 
 @NgModule({
